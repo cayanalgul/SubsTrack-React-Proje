@@ -1,16 +1,151 @@
-# React + Vite
+# SubsTrack
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SubsTrack, kullanıcıların dijital aboneliklerini tek bir yerden takip edebilmesini sağlayan React tabanlı bir abonelik takip uygulamasıdır.
 
-Currently, two official plugins are available:
+Uygulama üzerinden kullanıcılar abonelik paketlerini ekleyebilir, mevcut aboneliklerini görüntüleyebilir, düzenleyebilir ve silebilir. Aylık abonelik harcamaları grafik üzerinden takip edilebilir.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Özellikler
 
-## React Compiler
+- Kullanıcı kayıt ve giriş sistemi
+- Giriş gerektiren sayfalar için korumalı route yapısı
+- Abonelik ekleme
+- Abonelik düzenleme
+- Abonelik silme
+- Aktif abonelikleri listeleme
+- Aylık abonelik harcamalarını grafik üzerinde görüntüleme
+- 3, 6, 9 ve 12 aylık grafik görüntüleme seçenekleri
+- Light / Dark Mode desteği
+- Kullanıcı ve abonelik verilerinin `localStorage` üzerinde saklanması
+- Logo.dev API ile servis logolarının gösterilmesi
+- Responsive tasarım
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Kullanılan Teknolojiler
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- JavaScript
+- CSS
+- Tailwind CSS
+- React Router
+- Recharts
+- Logo.dev API
+- LocalStorage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Tailwind CSS ağırlıklı olarak grid, flex ve responsive yerleşimlerde; klasik CSS ise genel tasarım, component stilleri, renk sistemi ve Light/Dark Mode yapısında kullanılmıştır.
+
+## Proje Yapısı
+
+```text
+src/
+├── assets/
+│   └── images/
+├── components/
+│   ├── dashboard/
+│   │   ├── Chart.jsx
+│   │   ├── DeleteConfirming.jsx
+│   │   ├── EditSubscription.jsx
+│   │   ├── SubscriptionAdd.jsx
+│   │   └── SubscriptionList.jsx
+│   ├── LoginForm.jsx
+│   ├── Navbar.jsx
+│   ├── ProtectedRoute.jsx
+│   └── RegisterForm.jsx
+├── data/
+│   └── subscriptions.json
+├── pages/
+│   ├── Dashboard.jsx
+│   └── Home.jsx
+├── styles/
+│   ├── components.css
+│   ├── dashboard.css
+│   ├── global.css
+│   └── home.css
+└── ...
+```
+
+## Kurulum
+
+Projeyi bilgisayarınıza indirdikten sonra proje klasöründe terminal açın.
+
+### 1. Bağımlılıkları yükleyin
+
+```bash
+npm install
+```
+
+### 2. Environment dosyasını oluşturun
+
+Projenin ana dizininde `.env` dosyası oluşturun.
+
+```env
+VITE_LOGO_DEV_KEY=YOUR_LOGO_DEV_PUBLISHABLE_KEY
+```
+
+Logo.dev üzerinden aldığınız publishable key değerini buraya ekleyin.
+
+> `.env` dosyasında değişiklik yaptıktan sonra geliştirme sunucusunu yeniden başlatmanız gerekir.
+
+### 3. Projeyi çalıştırın
+
+```bash
+npm run dev
+```
+
+Terminalde verilen yerel adresi tarayıcıda açın.
+
+Genellikle:
+
+```text
+http://localhost:5173
+```
+
+## Kullanım
+
+1. Ana sayfadaki **Kayıt Ol** butonundan kullanıcı hesabı oluşturun.
+2. Kayıt işleminden sonra Dashboard sayfasına yönlendirilirsiniz.
+3. **Abonelik Paketleri** bölümünden istediğiniz servisin paketini seçip ekleyin.
+4. Eklediğiniz abonelikler **Güncel Abonelikler** bölümünde görüntülenir.
+5. Abonelikleri düzenleyebilir veya silebilirsiniz.
+6. Aylık toplam abonelik harcamalarınızı grafik üzerinden takip edebilirsiniz.
+7. Navbar üzerindeki tema butonuyla Light ve Dark Mode arasında geçiş yapabilirsiniz.
+
+## Veri Saklama
+
+Bu proje backend kullanmamaktadır.
+
+Kullanıcı bilgileri ve abonelik verileri tarayıcının `localStorage` alanında saklanır. Bu nedenle tarayıcı verileri temizlendiğinde uygulamada kayıtlı kullanıcı ve abonelik bilgileri de silinebilir.
+
+## Abonelik Verileri
+
+Servis ve paket bilgileri:
+
+```text
+src/data/subscriptions.json
+```
+
+dosyasında tutulur.
+
+Her servis genel olarak aşağıdaki yapıyı kullanır:
+
+```json
+{
+  "id": "spotify",
+  "name": "Spotify",
+  "domain": "spotify.com",
+  "plans": [
+    {
+      "id": "spotify-individual",
+      "name": "Bireysel",
+      "price": 99,
+      "currency": "TRY",
+      "period": "month"
+    }
+  ]
+}
+```
+
+`domain` alanı Logo.dev üzerinden ilgili servisin logosunu göstermek için kullanılır.
+
+## Not
+
+Abonelik fiyatları zaman içerisinde değişebilir. `subscriptions.json` dosyasındaki fiyatların gerektiğinde güncellenmesi gerekir.
