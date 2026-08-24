@@ -1,0 +1,396 @@
+{
+  "services": [
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "domain": "spotify.com",
+      "plans": [
+        {
+          "id": "spotify-individual",
+          "name": "Bireysel",
+          "price": 99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "spotify-student",
+          "name": "Öğrenci",
+          "price": 55,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "spotify-duo",
+          "name": "Duo",
+          "price": 135,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "spotify-family",
+          "name": "Aile",
+          "price": 165,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "domain": "netflix.com",
+      "plans": [
+        {
+          "id": "netflix-basic",
+          "name": "Temel",
+          "price": 189.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "netflix-standard",
+          "name": "Standart",
+          "price": 289.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "netflix-premium",
+          "name": "Premium",
+          "price": 379.99,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+",
+      "domain": "disneyplus.com",
+      "plans": [
+        {
+          "id": "disney-plus-ads",
+          "name": "Reklamlı",
+          "price": 249.9,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "disney-plus-ad-free",
+          "name": "Reklamsız",
+          "price": 449.9,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "amazon-prime",
+      "name": "Amazon Prime",
+      "domain": "amazon.com.tr",
+      "plans": [
+        {
+          "id": "amazon-prime-Ayly",
+          "name": "Prime",
+          "price": 69.9,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "apple-music",
+      "name": "Apple Music",
+      "domain": "apple.com",
+      "plans": [
+        {
+          "id": "apple-music-individual",
+          "name": "Bireysel",
+          "price": 89.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "apple-music-student",
+          "name": "Öğrenci",
+          "price": 49.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "apple-music-family",
+          "name": "Aile",
+          "price": 149.99,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "apple-tv",
+      "name": "Apple TV",
+      "domain": "apple.com",
+      "plans": [
+        {
+          "id": "apple-tv-Ayly",
+          "name": "Standart",
+          "price": 89.99,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "icloud-plus",
+      "name": "iCloud+",
+      "domain": "icloud.com",
+      "plans": [
+        {
+          "id": "icloud-50gb",
+          "name": "50 GB",
+          "price": 49.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "icloud-200gb",
+          "name": "200 GB",
+          "price": 169.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "icloud-2tb",
+          "name": "2 TB",
+          "price": 549.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "icloud-6tb",
+          "name": "6 TB",
+          "price": 1699.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "icloud-12tb",
+          "name": "12 TB",
+          "price": 3399.99,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-365",
+      "name": "Microsoft 365",
+      "domain": "microsoft.com",
+      "plans": [
+        {
+          "id": "microsoft-365-personal",
+          "name": "Bireysel",
+          "price": 329.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "microsoft-365-family",
+          "name": "Aile",
+          "price": 409.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "microsoft-365-premium",
+          "name": "Premium",
+          "price": 719.99,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "xbox-game-pass",
+      "name": "Xbox Game Pass",
+      "domain": "xbox.com",
+      "plans": [
+        {
+          "id": "game-pass-essential",
+          "name": "Essential",
+          "price": 269,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "game-pass-premium",
+          "name": "Premium",
+          "price": 409,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "game-pass-ultimate",
+          "name": "Ultimate",
+          "price": 529,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "gain",
+      "name": "GAİN",
+      "domain": "gain.tv",
+      "plans": [
+        {
+          "id": "gain-premium",
+          "name": "Premium",
+          "price": 249,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "google-one",
+      "name": "Google One",
+      "domain": "one.google.com",
+      "plans": [
+        {
+          "id": "google-one-lite",
+          "name": "Lite 30 GB",
+          "price": 37.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "google-one-basic",
+          "name": "Basic 100 GB",
+          "price": 84.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "google-one-standard",
+          "name": "Standard 200 GB",
+          "price": 129.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "google-ai-plus",
+          "name": "Google AI Plus 400 GB",
+          "price": 199.99,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "google-ai-pro",
+          "name": "Google AI Pro 5 TB",
+          "price": 869.99,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "s-sport-plus",
+      "name": "S Sport Plus",
+      "domain": "ssportplus.com",
+      "plans": [
+        {
+          "id": "s-sport-plus-Ayly",
+          "name": "Standart",
+          "price": 399,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "tod",
+      "name": "TOD",
+      "domain": "todtv.com.tr",
+      "plans": [
+        {
+          "id": "tod-super-lig-Ayly",
+          "name": "Süper Lig Aylık",
+          "price": 1590,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe",
+      "domain": "adobe.com",
+      "plans": [
+        {
+          "id": "adobe-creative-cloud-pro",
+          "name": "Creative Cloud Pro",
+          "price": 1627.2,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "adobe-creative-cloud-standard",
+          "name": "Creative Cloud Standard",
+          "price": 1268.4,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "adobe-photography",
+          "name": "Fotoğrafçılık",
+          "price": 478.8,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "adobe-acrobat-pro",
+          "name": "Acrobat Pro",
+          "price": 478.8,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "adobe-acrobat-standard",
+          "name": "Acrobat Standard",
+          "price": 358.8,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "adobe-photoshop",
+          "name": "Photoshop",
+          "price": 549.6,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "adobe-premiere",
+          "name": "Premiere",
+          "price": 549.6,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "adobe-incopy",
+          "name": "InCopy",
+          "price": 120.0,
+          "currency": "TRY",
+          "period": "Ay"
+        },
+        {
+          "id": "adobe-stock-ai-studio",
+          "name": "Adobe Stock AI Studio",
+          "price": 837.6,
+          "currency": "TRY",
+          "period": "Ay"
+        }
+      ]
+    }
+  ]
+}
