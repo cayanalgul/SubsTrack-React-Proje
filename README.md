@@ -75,12 +75,15 @@ npm install
 
 ### 2. Environment dosyasını oluşturun
 
-Projenin ana dizininde `.env` dosyası oluşturun.
+Projenin ana dizininde `.env` dosyası oluşturun. Logo.dev üzerinden KEY alabilirsiniz kendiminkinide proje için paylaştım aşağıda.
 
 ```env
 VITE_LOGO_DEV_KEY=YOUR_LOGO_DEV_PUBLISHABLE_KEY
 ```
-
+Projede kullanılan KEY bunu kullanınız
+```
+VITE_LOGO_DEV_KEY=pk_RXP9x7gfTNSxz9EWp2thVA
+```
 Logo.dev üzerinden aldığınız publishable key değerini buraya ekleyin.
 
 > `.env` dosyasında değişiklik yaptıktan sonra geliştirme sunucusunu yeniden başlatmanız gerekir.
